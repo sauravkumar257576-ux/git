@@ -1,0 +1,16 @@
+git init :- git init ka upayog kisi folder to trak karne ke liye kiyea jata hai jab git init likhate ho to w wo folder rposatory ban jata hai and git usako track karta rahata hai
+
+git status :- ye batata hai ki kon sa file track ho raha hai ya kon si file staging area me hai kon si file change huyi aur kon si nahi huyi
+
+git add :- ye file ko working directory se staging area me bhegati hai agar tumako lagata hai koi file me jo kaam karna tha wo kar chuke hai aur usako sab ke saath share karna chahiye tab use karte hai
+
+git commit :- snapshot le liya,chekpoint save kar liya, apana codebase hai usame ye do file ko add kake snapshot le liya
+
+git log :- ye sare chekpoint dikhata hai
+
+git log oneline :- agar ek line me sare snapshot ko dekhana chahate ho 
+
+
+#### aba  kisi bhi file me jo changes karoje wo sab git se pata chal gayega
+
+git add. :- isase jo file change track huyi hai usako phir se staging area me laya ja sakata hai
