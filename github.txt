@@ -1,0 +1,14 @@
+touch file.md :- ye ek mardown file banata hai jisaka naam file.md hai
+
+git push origin main :- agar local reposatary me koi bhi changes kiye to use github reposatary me bhi apply karne ke liye iska use karte hai isame main branch ka naam hai and origin remote reposatary ka naam hai
+
+git remote -v :- git remote -v command का इस्तेमाल यह देखने के लिए होता है कि तुम्हारी Local Git Repository किस Remote Repository (GitHub) से connected है।
+
+git branch -M branch name :- isase tumahare current branch ka naame change ho sakata hai
+
+git config --global init.defaultBranch main :- isase git ko batate hai ki koi bhi git reposatary ka naam defaul main rakho insted of master
+
+
+git pull :- ye kya karta hai ki jab tum git hub per jakar koi change karte ho and tum usako apane local folder me lana chahate ho to git pull se aa jata hai
+
+

@@ -1,0 +1,49 @@
+git init :- git init ka upayog kisi folder to trak karne ke liye kiyea jata hai jab git init likhate ho to w wo folder rposatory ban jata hai and git usako track karta rahata hai
+
+git status :- ye batata hai ki kon sa file track ho raha hai ya kon si file staging area me hai kon si file change huyi aur kon si nahi huyi
+
+git add :- ye file ko working directory se staging area me bhegati hai agar tumako lagata hai koi file me jo kaam karna tha wo kar chuke hai aur usako sab ke saath share karna chahiye tab use karte hai
+
+git commit -m :- snapshot le liya,chekpoint save kar liya, apana codebase hai usame ye do file ko add kake snapshot le liya
+
+git log :- ye sare chekpoint dikhata hai
+
+git log oneline :- agar ek line me sare snapshot ko dekhana chahate ho 
+
+
+#### aba  kisi bhi file me jo changes karoje wo sab git se pata chal gayega
+
+git add . :- isase jo file change track huyi hai usako phir se staging area me laya ja sakata hai
+
+.gitignore :- kisi file ya folder ya kisi folder ke ander jo file hai usako hide karna hai to .gitignore file ke ander likh do 
+
+### empty folder ko git consider ya commit nahi karta hai to isake liye kisi empty folder ke ander .gitkeep file banakar commit kar sakate ho
+
+git branch :- isase pata laga sakete ho ki tum kon se branch me ho
+
+git branch text :- text naam se naya branch ban jayegi
+
+git switch branch name :- tum jis branch per switch karna chahate ho usaka naam likho
+
+git merge ui :- ui branch master branch ke saath merge ho gayegi usame first ek massage likhana hota hai and then esc and then :ws likhakar enter press karna hota hai 
+
+git branch -d ui :- ui branch ko delet kar deta hai
+
+git switch -c ui :- isase direct ui ek branch creat hota hai and us branch me shift ho jata hai
+
+### agar main branch and ui branch me koi file common hai aur dono me alag alga content likha hua hai to use marge karoge to merge failed likhega phir us file me jakar jo rakha hai wo rakho baki sabko hatao and phir se commit karo
+
+git stash :- maan lo abhi tum bahut sare folder per kaam kar rahe ho and boss ne bola ki abhi ye sab kaam chodo and kisi aur folder ka kaam karke do 2 min me to ham jis folder me pahale se kaam kar rahe the usako stash me save kar sakate hai and jo next foder per kaam karna hai wo kaam karke stash me se saari file wapas le sakate hai
+
+git stash pop :- stash me store sari file wapas lane ke liye 
+
+git stash apply :- stash me bhi store rahegi and tumahare pass bhi
+
+git tag -a v1.0 -m "My release 1" :- agar maan lo tumahara softwere ban gaya and tum use relese karna chahate ho tab tag ka use kiye jata hai
+
+
+git tag v1.1 :- agala version nikalana hai to
+
+git rebase  master :- isaka use merge history ko delete karne ke liye hota hai
+
+
