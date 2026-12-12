@@ -9,6 +9,8 @@ git branch -M branch name :- isase tumahare current branch ka naame change ho sa
 git config --global init.defaultBranch main :- isase git ko batate hai ki koi bhi git reposatary ka naam defaul main rakho insted of master
 
 
-git pull :- ye kya karta hai ki jab tum git hub per jakar koi change karte ho and tum usako apane local folder me lana chahate ho to git pull se aa jata hai
+git pull origin main :- ye kya karta hai ki jab tum git hub per jakar koi change karte ho and tum usako apane local folder me lana chahate ho to git pull se aa jata hai
 
+git remote add origin https://github.com/sauravkumar257576-ux/git.git  :- agar ham koi naya repo ko git repo banaye and ham use git hub per upload karna chahate hai tab isaka use kiya jata hai
 
+git remote -v : - jo ham abhi repo ki baat kar rahe hia wo hai kya ye dekhane ke liye 
